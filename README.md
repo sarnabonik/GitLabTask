@@ -1,10 +1,10 @@
-# SF_1
+# GitLabTask
 
 ## Software Engineering Lab Task
 
 **Student Name:** Sarna Bonik
 
-**Repository Name:** SF_1
+**Repository Name:** GitLabTask
 
 ### Description
 This repository contains my Software Engineering Lab Task.
